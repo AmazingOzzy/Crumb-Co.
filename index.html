@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crumb &amp; Co. — Neighborhood Bakery</title>
+  <meta name="description" content="Crumb &amp; Co. is a neighborhood bakery at 14 Elm Street. Baked this morning, two doors down. Open Tuesday to Sunday, 7am to 3pm.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Crumb &amp; Co.</a>
+      <button
+        id="nav-toggle"
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#bakes">This Week's Bakes</a></li>
+          <li><a href="#hours">Hours</a></li>
+          <li><a href="#location">Location</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="container hero-inner">
+        <p id="status-badge" class="status-badge" aria-live="polite">
+          Open Tuesday to Sunday · 7am – 3pm
+        </p>
+        <h1>Crumb &amp; Co.</h1>
+        <p class="tagline">Baked this morning, two doors down</p>
+        <p class="hero-note">
+          Small-batch sourdough, cardamom buns, and seasonal tarts pulled warm from the oven at 14 Elm Street.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#bakes">See This Week's Bakes</a>
+          <a class="btn btn-secondary" href="#hours">Hours &amp; Location</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container narrow">
+        <p class="eyebrow">About Us</p>
+        <h2>Your neighborhood morning bakehouse</h2>
+        <p>
+          Crumb &amp; Co. started with a single deck oven, a starter passed down from a friend, and a simple goal: make honest bread and pastries for the people who live on our block.
+        </p>
+        <p>
+          We mix by hand before sunrise using regional stone-ground flour, cultured butter, and whole spices. When the racks clear out in the afternoon, we sweep up and start the doughs for tomorrow.
+        </p>
+      </div>
+    </section>
+
+    <section id="bakes" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">This Week's Bakes</p>
+          <h2>Fresh on the counter</h2>
+          <p class="section-intro">
+            Baked in small batches every morning. Stop in early for the warmest tray.
+          </p>
+        </div>
+
+        <div class="bakes-grid">
+          <article class="bake-card">
+            <div class="bake-card-top">
+              <span class="bake-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="8"></circle>
+                  <path d="M12 12c0-2.2 1.8-4 4-4"></path>
+                  <path d="M12 12c0 2.2-1.8 4-4 4"></path>
+                  <path d="M9.5 9.5c1.5-1.5 3.5-1.5 5 0"></path>
+                </svg>
+              </span>
+              <span class="bake-price" aria-label="Price placeholder">$—</span>
+            </div>
+            <h3>Cardamom Buns</h3>
+            <p>
+              Twisted brioche knots layered with brown butter, freshly cracked green cardamom, and a light crunch of pearl sugar.
+            </p>
+          </article>
+
+          <article class="bake-card">
+            <div class="bake-card-top">
+              <span class="bake-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 15c0-4.5 3.6-8 8-8s8 3.5 8 8v1.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 16.5V15Z"></path>
+                  <path d="M9 10.5l2 2.5"></path>
+                  <path d="M13 10l2 2.5"></path>
+                </svg>
+              </span>
+              <span class="bake-price" aria-label="Price placeholder">$—</span>
+            </div>
+            <h3>Sourdough Loaf</h3>
+            <p>
+              Slow-fermented 36-hour country loaf with a blistered, deeply caramelized crust and a tender, open crumb.
+            </p>
+          </article>
+
+          <article class="bake-card">
+            <div class="bake-card-top">
+              <span class="bake-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 13h16l-1.5 5.5a1.5 1.5 0 0 1-1.45 1.1H6.95a1.5 1.5 0 0 1-1.45-1.1L4 13Z"></path>
+                  <path d="M5 13c1.5-2.5 4.2-4 7-4s5.5 1.5 7 4"></path>
+                  <path d="M12 9V6"></path>
+                </svg>
+              </span>
+              <span class="bake-price" aria-label="Price placeholder">$—</span>
+            </div>
+            <h3>Lemon Tart</h3>
+            <p>
+              Crisp all-butter shortcrust shell filled with bright, silky Meyer lemon curd and a touch of grated zest.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="hours" class="section section-alt">
+      <div class="container info-grid">
+        <div class="info-card">
+          <p class="eyebrow">Opening Hours</p>
+          <h2>When the oven is warm</h2>
+          <p class="hours-summary">
+            Open Tuesday to Sunday, 7am to 3pm. Closed Monday.
+          </p>
+          <dl class="hours-list">
+            <div class="hours-row" data-days="2,3,4,5,6,0">
+              <dt>Tuesday – Sunday</dt>
+              <dd>7am – 3pm</dd>
+            </div>
+            <div class="hours-row hours-closed" data-days="1">
+              <dt>Monday</dt>
+              <dd>Closed</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div id="location" class="info-card location-card">
+          <p class="eyebrow">Location</p>
+          <h2>Find us on foot</h2>
+          <address class="street-address">
+            <strong>Crumb &amp; Co.</strong><br>
+            14 Elm Street
+          </address>
+          <p>
+            Look for the sage green awning and the chalkboard menu on the sidewalk—two doors down from the Elm Street corner.
+          </p>
+          <div class="walking-note">
+            <span class="pin-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21s-6-5.3-6-10.5a6 6 0 1 1 12 0C18 15.7 12 21 12 21Z"></path>
+                <circle cx="12" cy="10.5" r="2.2"></circle>
+              </svg>
+            </span>
+            <span>Walk-in counter · Street bike rack out front</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container narrow contact-block">
+        <p class="eyebrow">Contact</p>
+        <h2>Questions or a loaf set aside?</h2>
+        <p>
+          Send us a note before 9am if you'd like us to tuck a sourdough loaf or a box of cardamom buns behind the counter for you.
+        </p>
+        <p class="contact-action">
+          <a class="contact-email" href="mailto:hello@crumbandco.example">hello@crumbandco.example</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Crumb &amp; Co.</strong> · 14 Elm Street</p>
+      <p>Open Tuesday to Sunday, 7am – 3pm · Closed Monday</p>
+    </div>
+  </footer>
+</body>
+</html>
