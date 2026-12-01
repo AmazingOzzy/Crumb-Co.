@@ -542,7 +542,10 @@ button:focus-visible {
 .footer-inner {
   display: flex;
   flex-direction: column;
+  align-items: center;
+  justify-content: center;
   gap: 0.35rem;
+  text-align: center;
 }
 
 .footer-inner p {
@@ -586,12 +589,6 @@ button:focus-visible {
 
   .info-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .footer-inner {
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
   }
 }
 
