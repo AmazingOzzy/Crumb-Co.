@@ -129,12 +129,26 @@ button:focus-visible {
 }
 
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   font-family: var(--font-serif);
   font-size: 1.25rem;
   font-weight: 700;
   color: var(--text-dark);
   text-decoration: none;
   padding-block: 0.35rem;
+}
+
+.brand-logo {
+  display: block;
+  flex-shrink: 0;
+  color: var(--accent);
+}
+
+.brand .brand-logo {
+  width: 1.65rem;
+  height: 1.25rem;
 }
 
 .brand:hover {
@@ -228,9 +242,18 @@ button:focus-visible {
 }
 
 .hero h1 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
   font-size: clamp(2.25rem, 8vw, 3.5rem);
   margin-bottom: 0.75rem;
   letter-spacing: -0.01em;
+}
+
+.hero-title .brand-logo {
+  width: clamp(2.1rem, 7vw, 3.1rem);
+  height: auto;
 }
 
 .tagline {
